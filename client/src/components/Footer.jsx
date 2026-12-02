@@ -198,12 +198,26 @@ export default function Footer() {
 
           {/* Bottom bar */}
           <div
-            className={`mt-10 flex flex-col gap-2 border-t border-white/10 py-5 text-center text-[13px] sm:mt-12 sm:flex-row sm:items-center sm:justify-between sm:text-left ${reveal(inView)}`}
-            style={delay(4)}
-          >
-            <p>© 2026 Lucky Travels Bharuch. All rights reserved.</p>
-            <p>Travel comfortably. Arrive confidently.</p>
-          </div>
+  className={`mt-10 flex flex-col gap-2 border-t border-white/10 py-5 text-center text-[13px] sm:mt-12 sm:flex-row sm:items-center sm:justify-between sm:text-left ${reveal(inView)}`}
+  style={delay(4)}
+>
+  <p>© 2026 Lucky Travels Bharuch. All rights reserved.</p>
+
+  <p>
+    <a
+      href="mailto:naimiasif123@gmail.com"
+      style={{
+        color: "inherit",
+        textDecoration: "none",
+        cursor: "pointer",
+      }}
+    >
+      Designed &amp; Developed by GRAPHICWALA STUDIO.
+    </a>
+  </p>
+
+  <p>Travel comfortably. Arrive confidently.</p>
+</div>
         </div>
       </footer>
     </>
