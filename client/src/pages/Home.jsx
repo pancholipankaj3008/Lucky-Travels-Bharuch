@@ -10,7 +10,7 @@ export default function Home() {
   const [showPopup, setShowPopup] = useState(false)
 
   // Apna mobile number yahan dalein
-  const phoneNumber = '91XXXXXXXXXX'
+  const phoneNumber = '918866777110'
 
   useEffect(() => {
     const timer = setTimeout(() => {
