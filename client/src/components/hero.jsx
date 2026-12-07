@@ -286,20 +286,39 @@ export default function Hero() {
           </p>
 
           {/* Buttons: reveal wrapper alag, hover andar (delay hover ko slow na kare) */}
-          <div className={`mt-8 lg:mt-12 ${revealUp(mounted)}`} style={heroDelay(950)}>
-            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
-              <a href="/contact" className={`${btnPrimary} w-full sm:w-auto`}>
-                <Shine />
-                Call Now For Best Deal 
-                <ArrowRight />
-              </a>
-              <a href="/cars" className={`${btnSecondary} w-full sm:w-auto`}>
-                <Shine />
-                Get Fare On WhatsApp
-                <ArrowRight />
-              </a>
-            </div>
-          </div>
+          
+{/* Buttons */}
+<div className={`mt-8 lg:mt-12 ${revealUp(mounted)}`} style={heroDelay(950)}>
+  <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+
+    {/* Direct Call Button */}
+    <a
+      href="tel:+918866777110"
+      className={`${btnPrimary} w-full sm:w-auto`}
+    >
+      <Shine />
+      <Phone />
+      Call Now For Best Deal
+      <ArrowRight />
+    </a>
+
+    {/* Direct WhatsApp Button */}
+    <a
+      href={`${WHATSAPP_URL}?text=${encodeURIComponent(
+        'Hello Lucky Travels, I want to know the best cab fare.'
+      )}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={`${btnSecondary} w-full sm:w-auto`}
+    >
+      <Shine />
+      Get Fare On WhatsApp
+      <ArrowRight />
+    </a>
+
+  </div>
+</div>
+
 
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-base font-semibold sm:text-lg lg:mt-12">
             <span className={`inline-flex items-center gap-3 ${revealUp(mounted)}`} style={heroDelay(1100)}>
