@@ -75,7 +75,7 @@ export default function Navbar() {
           to="/contact"
           className="hidden shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md bg-[#e3252d] px-3.5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#c81f26] md:inline-flex lg:gap-2 lg:px-5 lg:py-3 lg:text-[16px]"
         >
-          Book Your Ride
+          Call & Book Your Ride
           <ArrowRight className="h-4 w-4 lg:h-5 lg:w-5" />
         </Link>
 
@@ -133,7 +133,7 @@ export default function Navbar() {
             onClick={closeMenu}
             className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#e3252d] px-5 py-3 font-semibold text-white transition hover:bg-[#c81f26]"
           >
-            Book Your Ride
+            Call & Book Your Ride
             <ArrowRight />
           </Link>
         </div>

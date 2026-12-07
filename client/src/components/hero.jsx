@@ -290,12 +290,12 @@ export default function Hero() {
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
               <a href="/contact" className={`${btnPrimary} w-full sm:w-auto`}>
                 <Shine />
-                Book Your Ride
+                Call Now For Best Deal 
                 <ArrowRight />
               </a>
               <a href="/cars" className={`${btnSecondary} w-full sm:w-auto`}>
                 <Shine />
-                Explore Our Cars
+                Get Fare On WhatsApp
                 <ArrowRight />
               </a>
             </div>
